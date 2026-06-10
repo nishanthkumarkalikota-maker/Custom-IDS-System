@@ -1,0 +1,9 @@
+RULE 1: Detect Port Scan
+Condition: More than 10 connection attempts
+
+RULE 2: Detect SSH Brute Force
+Condition: More than 5 failed login attempts
+
+RULE 3: Detect Suspicious IP
+Condition: Unknown IP accessing multiple services
+

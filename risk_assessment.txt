@@ -1,0 +1,16 @@
+Risk Assessment
+
+Low Risk:
+Normal network activity
+
+Medium Risk:
+Limited port scanning activity
+
+High Risk:
+Repeated port scanning and SSH brute force attacks
+
+Observed Risk Level:
+High
+
+Reason:
+Multiple reconnaissance attempts and repeated authentication failures were detected during monitoring.

@@ -1,0 +1,23 @@
+Custom Intrusion Detection System Investigation Report
+
+Project:
+Custom Intrusion Detection System (IDS)
+
+Objective:
+Detect suspicious security events and generate alerts automatically.
+
+Events Analyzed:
+
+* Port Scan Activity
+* SSH Brute Force Attempts
+
+Detection Results:
+
+* Port Scan Detected
+* SSH Brute Force Detected
+
+Analysis:
+Multiple port scanning events and repeated SSH authentication failures were identified from the monitored security logs.
+
+Conclusion:
+The IDS successfully detected suspicious activities and generated alerts for further investigation.
